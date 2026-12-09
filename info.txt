@@ -1,0 +1,9 @@
+<img src="assets/images/photo for CET.jpg" alt="photo">
+    <h1>Vishesh Jadhav</h1>
+    <p>Mumbai, Maharashtra</p>
+    <p>"Software Engineer"</p>
+    <a href="https://github.com/Vishesh-Develop">Github</a>
+    <a href="https://www.frontendmentor.io/profile/Vishesh-Develop">Frontend Mentor</a>
+    <a href="https://www.linkedin.com/in/vishesh-jadhav-688237271/">Linkedin</a>
+    <a href="https://x.com/Jadhavvishesh77">Twitter(X)</a>
+    <a href="https://www.instagram.com/visheshytt/">Instagram</a>
