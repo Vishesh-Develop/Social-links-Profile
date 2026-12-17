@@ -1,14 +1,26 @@
+body{
+    background-color:  #B4D7CD;
+
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
 .card {
-    height: 580px;
-    width: 400px;
-    border: 2px solid black;
+    height: 600px;
+    width: 450px;
+    /* border: 2px solid black; */
     border-radius: 12px;
-    margin: 100px auto;
+    /* margin: 100px auto; */
     text-align: center;
     padding-left: 40px;
     padding-right: 40px;
-    /* background-color: darkgrey; */
-    /* color: white; */
+    background-color: #FFEEB3;
+    color:  black;
     box-sizing: border-box;
 }
 
@@ -26,12 +38,23 @@
 
 .desc h2 {
     margin-top: 5px;
-    font-size: 1.7rem;
+    font-size: 1.8rem;
     margin-bottom: 5px;
+    font-weight: 500;
+    color: 	#263746;
 }
 
 .location {
     margin: 5px 0 20px 0;
+    color:	#F47321;
+    /* opacity: ; */
+    font-weight: 600;
+}
+
+.profession{
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: 	#344451;
 }
 
 .links {
@@ -41,16 +64,48 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 15px;
+    gap: 20px;
 }
 
 .links a {
     /* height: 100px;
     width: 200px; */
-    border: 2px solid black;
+    border: 1px solid #7894B2;
     /* margin-bottom: 15px; */
     text-decoration: none;
     padding:12.5px 0 ;
     text-align: center;
     border-radius: 10px;
+    color: 	#FFFFFF;
+    background-color: #8EA8C3;
+    transition: all 0.25s ease-in-out;
+    font-size: 1.09rem;
+    font-weight: 600;
+    letter-spacing: 0.2px ;
+}
+
+.links a:hover{
+    box-shadow: 0 6px 15px rgba(38, 55, 70, 0.22);
+    background-color: #F47321;
+    border-color: #F47321;
+    transform: translateY(-3px);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        padding: 20px;
+    }
+
+    .links {
+        gap: 15px;
+    }
 }
