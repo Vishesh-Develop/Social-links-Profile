@@ -99,10 +99,11 @@ body{
 
 @media (max-width: 600px) {
     .card {
-        width: 100%;
+        width: 90%;
         max-width: 450px;
         height: auto;
         padding: 20px;
+        margin: 20px auto;
     }
 
     .links {
