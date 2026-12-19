@@ -7,15 +7,17 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-
 }
+
+*{
+    box-sizing: border-box;
+}
+
 
 .card {
     height: 600px;
     width: 450px;
-    /* border: 2px solid black; */
     border-radius: 12px;
-    /* margin: 100px auto; */
     text-align: center;
     padding-left: 40px;
     padding-right: 40px;
@@ -32,9 +34,6 @@ body{
     border-radius: 50%;
 }
 
-/* .desc,.profession  {
-    /* margin-bottom: 20px 0 5px 0; */
-/* } */ 
 
 .desc h2 {
     margin-top: 5px;
@@ -47,7 +46,6 @@ body{
 .location {
     margin: 5px 0 20px 0;
     color:	#F47321;
-    /* opacity: ; */
     font-weight: 600;
 }
 
@@ -58,20 +56,14 @@ body{
 }
 
 .links {
-    /* height: 200px;
-    width: 200px; */
     margin: 20px auto; 
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     gap: 20px;
 }
 
 .links a {
-    /* height: 100px;
-    width: 200px; */
     border: 1px solid #7894B2;
-    /* margin-bottom: 15px; */
     text-decoration: none;
     padding:12.5px 0 ;
     text-align: center;
@@ -91,9 +83,6 @@ body{
     transform: translateY(-3px);
 }
 
-*{
-    box-sizing: border-box;
-}
 
 /* Responsive Design */
 
